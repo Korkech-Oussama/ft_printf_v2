@@ -71,6 +71,8 @@ int	ft_printf(const char *fmt, ...)
 	va_list	ap;
 	int		counter;
 
+	if(!fmt)
+		return (-1);
 	counter = 0;
 	va_start(ap, fmt);
 	counter = fmt_handler(&fmt, ap);
